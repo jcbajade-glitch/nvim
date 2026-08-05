@@ -6,7 +6,13 @@
 local M = {}
 
 M.base46 = {
-	theme = "onedark",
+  theme = "gruvbox",
+  theme_toggle = "gruvbox",
+  -- transparency = true,
+
+  integrations = {
+    "render-markdown", -- Tells NvChad to build highlight bytecode for this plugin
+  },
 
 	-- hl_override = {
 	-- 	Comment = { italic = true },

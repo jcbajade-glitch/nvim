@@ -6,8 +6,8 @@
 local M = {}
 
 M.base46 = {
-  theme = "gruvbox",
-  theme_toggle = "gruvbox",
+  theme = "ayu_dark",
+  theme_toggle = "ayu_dark",
   -- transparency = true,
 
   integrations = {

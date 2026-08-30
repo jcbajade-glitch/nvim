@@ -62,8 +62,8 @@ map("v", "p", '"_dP', opts)
 map("n", "<C-l>", "<C-d>zz", opts)
 map("n", "<C-h>", "<C-u>zz", opts)
 
-map("n", "<C-k>", "<C-y>", opts)
-map("n", "<C-j>", "<C-e>", opts)
+map("n", "<C-j>", "<cmd>cnext<CR>", opts)
+map("n", "<C-k>", "<cmd>cprev<CR>", opts)
 
 
 -- map({ "n", "i", "v" }, "<C-s>", "<cmd> w <cr>")

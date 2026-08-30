@@ -9,7 +9,8 @@ local servers = {
   "svelte",       -- Added for Svelte
   "tailwindcss", -- Added for Tailwind v4
   "eslint",      -- Added for inline linting/monorepo rules
-  "vtsls"        -- Added for high-performance TypeScript/Drizzle ORM support
+  "vtsls",        -- Added for high-performance TypeScript/Drizzle ORM support
+  "r_language_server"
 }
 
 -- Loop and initialize them via the modern Neovim 0.11+ API

@@ -29,6 +29,19 @@ for _, lsp in ipairs(servers) do
     })
   end
 
+  if lsp == "jdtls" then
+    opts.settings = vim.tbl_deep_extend("force", opts.settings or {}, {
+      java = {
+        project = {
+          referencedLibraries = {
+            "/home/jannbajade/Templates/javafx-sdk-21.0.12/lib/*.jar", -- System Arch/AUR package
+            -- "/path/to/javafx-sdk-21/lib/*.jar", -- Alternative: Unzipped SDK path
+          },
+        },
+      },
+    })
+  end
+
   -- Modern Neovim 0.11+ API: Configure and turn on the server configuration
   vim.lsp.config(lsp, opts)
   vim.lsp.enable(lsp)

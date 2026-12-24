@@ -26,6 +26,18 @@ map("n", "<A-j>", "<C-w>j", opts)
 map("n", "<A-k>", "<C-w>k", opts)
 map("n", "<A-l>", "<C-w>l", opts)
 
+map("n", "j", "gj", opts)
+map("n", "k", "gk", opts)
+
+map("n", "<C-l>", "<C-d>zz", opts)
+map("n", "<C-h>", "<C-u>zz", opts)
+map("n", "<C-j>", "<C-e>", opts)
+map("n", "<C-k>", "<C-y>", opts)
+
+map("n", "<S-l>", "<cmd>cnext<CR>", opts)
+map("n", "<S-h>", "<cmd>cprev<CR>", opts)
+
+
 map("n", ";", ":", { desc = "CMD enter command mode" })
 map("i", "zx", "<ESC>")
 
@@ -42,9 +54,6 @@ map("n", "<A-Down>", ":resize -2<CR>", opts)
 map("n", "<A-Left>", ":vertical resize -2<CR>", opts)
 map("n", "<A-Right>", ":vertical resize +2<CR>", opts)
 
-map("n", "<S-l>", function() require("nvchad.tabufline").next() end, opts)
-map("n", "<S-h>", function() require("nvchad.tabufline").prev() end, opts)
-
 
 map("i", "zx", "<ESC>", opts)
 map("v", "zx", "<ESC>", opts)
@@ -59,11 +68,6 @@ map("v", "K", ":m '<-2<CR>gv=gv", opts)
 
 map("v", "p", '"_dP', opts)
 
-map("n", "<C-l>", "<C-d>zz", opts)
-map("n", "<C-h>", "<C-u>zz", opts)
-
-map("n", "<C-j>", "<cmd>cnext<CR>", opts)
-map("n", "<C-k>", "<cmd>cprev<CR>", opts)
 
 
 -- map({ "n", "i", "v" }, "<C-s>", "<cmd> w <cr>")

@@ -6,8 +6,8 @@
 local M = {}
 
 M.base46 = {
-  theme = "ayu_dark",
-  theme_toggle = "ayu_dark",
+  theme = "kanagawa-dragon",
+  theme_toggle = "kanagawa-dragon",
   -- transparency = true,
 
   integrations = {
@@ -18,6 +18,17 @@ M.base46 = {
 	-- 	Comment = { italic = true },
 	-- 	["@comment"] = { italic = true },
 	-- },
+}
+
+M.term = {
+  float = {
+    relative = "editor",
+    row = 0.05,
+    col = 0.05,
+    width = 0.9,  -- Increase to 0.9 (90% width)
+    height = 0.85, -- Increase to 0.85 (85% height)
+    border = "single",
+  },
 }
 
 -- M.nvdash = { load_on_startup = true }
